@@ -1,0 +1,6 @@
+<section class="al-hero">
+  <img src="{{ store.logo }}" alt="{{ store.name }}">
+  <h1>{{ component.text }}</h1>
+  <a class="al-btn" href="{{ component.url }}">{{ component.button }}</a>
+  {% if component.whatsapp %}<a class="al-wa" href="https://wa.me/{{ component.whatsapp }}" aria-label="واتساب"><i class="sicon-whatsapp"></i></a>{% endif %}
+</section>

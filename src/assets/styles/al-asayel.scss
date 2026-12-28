@@ -1,0 +1,17 @@
+:root{--al-rose:#b94f70;--al-blush:#e8aab5;--al-mist:#fbf1f1}
+body.theme-raed{background:var(--al-mist)}
+.al-hero{background:var(--al-blush);min-height:75svh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1.5rem;padding:3rem 1.5rem;text-align:center;position:relative;
+  img{width:min(260px,65%)} h1{font-size:clamp(1.25rem,3vw,2rem);color:#3d1622}}
+.al-btn{background:var(--al-rose);color:#fff;border-radius:8px;padding:.8rem 2.5rem;font-weight:700}
+.al-wa{position:absolute;bottom:1.25rem;left:1.25rem;width:3rem;height:3rem;border-radius:50%;background:var(--al-rose);color:#fff;display:grid;place-items:center;font-size:1.5rem}
+.al-cats{margin-block:2rem;
+  >div{display:grid;grid-template-columns:repeat(2,1fr);gap:1.25rem;@media(min-width:768px){grid-template-columns:repeat(3,1fr)}}
+  a{text-align:center}
+  img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:999px 999px 0 0;background:#f3cdd4}
+  span{display:block;position:relative;margin-top:-1.5rem;background:var(--al-rose);color:#fff;padding:.6rem;border-radius:50% 50% 10px 10px/40% 40% 10px 10px;font-weight:700}}
+.al-ribbon{background:#f3cdd4;text-align:center;padding:.75rem;border-radius:6px;margin-bottom:1.5rem}
+.al-new{margin-block:3rem;
+  h2{text-align:center;font-size:1.6rem;font-weight:700;margin-bottom:1.5rem;
+    &::after{content:'';display:block;width:9rem;height:1px;background:var(--al-rose);margin:.8rem auto 0}}}
+.s-product-card-entry{border-radius:12px;overflow:hidden}
+.s-product-card-content-footer salla-button button{background:var(--al-rose);border-color:var(--al-rose);color:#fff}

@@ -1,0 +1,11 @@
+<section class="container al-cats">
+  {% if component.title %}<p class="al-ribbon">{{ component.title }}</p>{% endif %}
+  <div>
+    {% for cat in component.categories %}
+      <a href="{{ cat.url }}">
+        <img src="{{ cat.image ? cat.image : 'images/placeholder.png'|asset }}" alt="" loading="lazy">
+        <span>{{ cat.name }}</span>
+      </a>
+    {% endfor %}
+  </div>
+</section>
